@@ -6,6 +6,31 @@
 ![node](https://img.shields.io/badge/node-%E2%89%A522-informational)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 
+
+> **Adversarial multi-agent delivery court + 7 workflow skills for shipping indie games without AI slop.**
+
+### English Overview
+
+Coding agents make shipping fast — and rubber-stamping broken builds even faster. When the same model writes the code, runs a shallow test, and grades its own output 8/10, *"all checks green"* only proves the checks stopped where the author stopped.
+
+**`game-de-ai`** pairs **7 lifecycle agent skills** (`skills/`, compliance layer) with a **zero-dependency Node.js ESM adversarial court** (`court/src/court.mjs`, enforcement layer) that plugs into terminal coding agents (`grok-build`, Claude Code, Codex, MCP workflows):
+
+- **Hard Role & Evidence Separation (enforced in code, locked by 27 negative-first tests):**
+  - `SELF_VERIFICATION` — The agent/executor that produced an artifact is rejected if it tries to verify it.
+  - `JUDGE_IS_AUTHOR` / `JUDGE_IS_ADVOCATE` — Proposal authors and advocates cannot sit as judge on the same case.
+  - `EVIDENCE_LAUNDERING` — Model inference cannot be registered as independently verified mechanical/human evidence.
+  - `JURY_SEAL_BROKEN` — Each juror ballot is SHA-sealed into an isolated file; tampering turns `audit verify` red.
+  - `NO_EVIDENCE_CITED` / `EVIDENCE_SOURCE_MISSING` — Rulings require ≥20 chars of reasoning backed by admitted, existing evidence files.
+- **Production Telemetry (not synthetic demo data):** 20 real game-production cases, 53 evidence artifacts, 31 cross-examination rounds, 65 jury ballots, and **468 hash-chained audit log entries**. Red-teamed against 23 adversarial bypass attempts (21 blocked in code; 2 structural trade-offs documented openly below).
+
+```bash
+git clone https://github.com/y22t19053/game-de-ai && cd game-de-ai
+npm test                                              # Run 27 adversarial rule tests (Node >= 22, 0 deps)
+node court/bin/court.mjs metrics show --root court    # Inspect metrics across 20 real production cases
+node court/bin/court.mjs case list --root court       # List dockets & rulings
+```
+
+---
 一套「AI 做游戏」的验收装置，三样东西：
 
 | 目录 | 是什么 | 拿什么证明它有用 |
