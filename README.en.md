@@ -6,13 +6,14 @@
 ![node](https://img.shields.io/badge/node-%E2%89%A522-informational)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 
-An acceptance apparatus for "AI-assisted game development". Three parts:
+An acceptance apparatus for "AI-assisted game development". Four parts:
 
 | Path | What it is | What backs it |
 |---|---|---|
-| [`skills/`](skills/) | Seven operating specs the agent follows (Markdown, Chinese): scoping, art, copy, POV, promo assets, audits, delivery | 15 iron rules, 3 tiers, A–H pipeline, 59 institutional archives |
-| [`court/`](court/) | A delivery court: zero-dependency Node, every claim gets evidence, every ruling gets a reason | 20 case files, 53 evidence items, 468 hash-chained log entries, 27 tests |
-| [`docs/`](docs/) | The specs that connect them | multi-agent parallelism / evidence tiers / shipping gates |
+| [`skills/`](skills/) | Eight operating specs the agent follows (Markdown, Chinese): scoping, audits, art/UI, copy, POV, promo posters, gold-master showcase, delivery | 15 iron rules, 3 tiers, A–H pipeline, R1–R12 anti-AI visual rules, 59 institutional archives |
+| [`court/`](court/) | A delivery court: zero-dependency Node, every claim gets evidence, every ruling gets a reason | 20 case files, 53 evidence items, 468 hash-chained log entries, 33 tests |
+| [`tools/`](tools/) | Cross-engine static doctor & audio/video truth gates (zero third-party Python deps) | `pitfall_doctor.py` (>650/1000L monoliths, silent WebGL→2D fallback, Godot autoload crash), `audio_truth_qc.py` (hum, pure-sine Oscillator fake foley, timer pulses), `copy_scan.py` (G01–G17) |
+| [`docs/`](docs/) | The specs that connect them | why a court / multi-agent parallelism / evidence tiers / shipping gates |
 
 ## The problem
 
@@ -29,10 +30,11 @@ This repo adds no features. It does one thing: **turns those sentences into chec
 
 ```bash
 git clone https://github.com/y22t19053/game-de-ai && cd game-de-ai
-npm test                                              # 27 tests
+npm test                                              # 33 tests (court + cross-engine arsenal)
 node court/bin/court.mjs metrics show --root court
 node court/bin/court.mjs audit verify --root court    # currently red — by design, see below
 node court/bin/court.mjs case list --root court
+python tools/pitfall_doctor.py .
 ```
 
 Argument order is **group → action → options**: `case list --root court` works, `--root court case list` prints usage.
@@ -75,9 +77,9 @@ Weaknesses belong in the docs, not in a post-mortem.
 
 ## The skills
 
-Seven Markdown specs, ordered by project lifecycle: `prompt-contract` (turn a vague ask into a 9-field task brief) · `project-audit` (read-only "docs vs reality" diff) · `game-de-ai` (art direction → spec → assets → implementation → real screenshots) · `poster-brief` (promo art from a 4-line brief) · `voice-deai` (de-AI the player-facing copy) · `pov-guard` (nobody knows what they cannot know) · `delivery-gate` (four questions before you say "done").
+Eight Markdown specs, ordered by project lifecycle: `prompt-contract` (turn a vague ask into a 9-field task brief) · `project-audit` (read-only "docs vs reality" diff + `<=650`-line monolith & 2-Strike checks) · `game-de-ai` (art direction → Diegetic UI spec → assets → implementation → real screenshots) · `poster-brief` (promo art from a 4-line brief) · `voice-deai` (de-AI the player-facing copy) · `pov-guard` (nobody knows what they cannot know) · `goldmaster-showcase` (dual-layer debug/cheat lockdown with `SHA-256` seal + zero-pollution `tools/` 1080p store screenshots & 2-min+ gameplay video pipeline) · `delivery-gate` (four external-reality questions + `20–35s` gameplay audio/video truth proof before you say "done").
 
-Install: drop a skill directory into your agent's skills dir (`~/.dsh/skills/` for DeepSeek Harness, `.claude/skills/` for Claude Code). The skills rely on discipline; `court/` is the enforced version — **skills ask, the court refuses**.
+Install: drop a skill directory into your agent's skills dir (`~/.dsh/skills/` for DeepSeek Harness, `.claude/skills/` for Claude Code). The skills rely on discipline; `court/` and `tools/` are the enforced version — **skills ask, the court and deterministic gates refuse**.
 
 ## Docs
 

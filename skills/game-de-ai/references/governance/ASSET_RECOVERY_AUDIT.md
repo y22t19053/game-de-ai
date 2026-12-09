@@ -2,7 +2,7 @@
 
 性质：只审计、只索引、只标注状态。**本轮没有重构、没有删除、没有修改任何机制实现，也没有补写任何没找到的东西。**
 
-检索范围：技能目录 `C:\Users\11ee11\.dsh\skills\game-de-ai\`（非 git 仓库，无版本历史，只有 `_backup/game-de-ai_V0.1_2026-11-15` 一份快照）、法庭仓库 `default-workspace\game-de-ai-court\`（git，5 个提交）、工作区 `_research\`（27 个子目录，含 `court_sim`、`court_case_c001..c004`、`menxia_daily`、`v02_menxia`、`v03_frontier`）。
+检索范围：技能目录 `~/.dsh/skills/game-de-ai/`（非 git 仓库，无版本历史，只有 `_backup/game-de-ai_V0.1_2026-11-15` 一份快照）、法庭仓库 `<workspace>/game-de-ai-court/`（git，5 个提交）、工作区 `_research/`（27 个子目录，含 `court_sim`、`court_case_c001..c004`、`menxia_daily`、`v02_menxia`、`v03_frontier`）。
 
 **先给一条硬结论**：与 V0.1 备份逐文件比对，**49 个文件里 0 个被删除**（当时 29 个，现 49 个，全部是新增）。所以「研究被丢进回收站」这件事没有发生；真正的问题是**状态没说清**，以及**一部分成果只有规则、没有入口**。
 

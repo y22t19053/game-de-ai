@@ -1,7 +1,7 @@
 {
   "name": "game-de-ai",
-  "version": "0.2.0",
-  "description": "让 AI 参与做的游戏少一点 AI 味：视觉/文案工作流 + 零依赖的交付法庭",
+  "version": "0.3.0",
+  "description": "让 AI 参与做的游戏少一点 AI 味：视觉/文案工作流 + 跨引擎体检与音视频真值门禁 + 零依赖交付法庭",
   "type": "module",
   "license": "MIT",
   "repository": {
@@ -14,7 +14,7 @@
   },
   "scripts": {
     "court": "node court/bin/court.mjs",
-    "test": "node --test court/test/court.test.mjs court/test/g2_check.test.mjs court/test/verifier.test.mjs",
+    "test": "node --test court/test/court.test.mjs court/test/g2_check.test.mjs court/test/verifier.test.mjs court/test/arsenal.test.mjs",
     "test:redteam": "cd court && node test/redteam.mjs"
   },
   "engines": {
@@ -23,6 +23,7 @@
   "files": [
     "court",
     "skills",
+    "tools",
     "docs",
     "README.md",
     "README.en.md",

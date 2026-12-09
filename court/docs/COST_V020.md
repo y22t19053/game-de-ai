@@ -1,6 +1,6 @@
 # 成本统计 V0.2.0（真实数据 + 缺失项）
 
-数据源：本机 DSH 会话日志 `C:\Users\11ee11\.dsh\sessions\--C-Users-11ee11-Documents-deepseek-harness-default-workspace--\session-5357d962-df98-41bd-9a18-f5b5bda0393c\session.v4.jsonl.zstd`（6.27 MB，解压 16.2 MB / 6214 行）。抽取脚本 `_tools/cost_windows.mjs`，原始结果 `_research/v02_cost/token_usage.json`。
+数据源：本机 DSH 会话日志 `~/.dsh/sessions/<workspace>/session-5357d962-df98-41bd-9a18-f5b5bda0393c/session.v4.jsonl.zstd`（6.27 MB，解压 16.2 MB / 6214 行）。抽取脚本 `_tools/cost_windows.mjs`，原始结果 `_research/v02_cost/token_usage.json`。
 
 **口径**：日志事件的 `usage` 键为 `inputTokens / outputTokens / cacheReadTokens / cacheWriteTokens / totalTokens`；同一 `usage` 对象会被多条事件重复记录，按 `${time}|${input}|${output}|${total}` 去重。
 `cacheRead` 是上下文复用，**不是本阶段新增消耗**；看成本要看 `input + output`。

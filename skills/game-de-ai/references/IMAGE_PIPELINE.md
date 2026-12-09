@@ -11,7 +11,7 @@
 | B 本地 Flux.1 | ⚠️ 有 fp8 权重，8GB 卡吃力 | ≈41s | ❌ | `flux1-dev` **禁商用**；schnell 可 | 0 |
 | C 云端抠图/生图 API | ❌ 无凭证 | — | ✅ 唯一可用路径 | 服务商条款 | 按量 |
 
-- 安装：`C:\Users\11ee11\Tools\comfyui\ComfyUI_windows_portable`；服务 `http://127.0.0.1:8188`。
+- 安装：`<tools>/comfyui/ComfyUI_windows_portable`；服务 `http://127.0.0.1:8188`。
 - 起停：`_research\local-ai-stack\scripts\start-ai-stack.ps1 -NoWindow`（日志 `comfyui.start.log`）／`stop-ai.ps1`。
 - **铁律：8GB 显存同时只能跑一个重服务——出图前先停 LLM（Ollama）；D 盘是外接 USB，冷加载慢、偶尔掉线。**
 - 批量：`_research\local-ai-stack\scripts\comfy_batch.py --prompts p.txt --run <name> --ckpt <ckpt> --steps N --cfg C --width 1024 --height 1024 --seed 1234`。输出 `D:\AI\datasets\comfy_out\<run>\*.png` + 同名 `.json` sidecar + `run_manifest.json`。

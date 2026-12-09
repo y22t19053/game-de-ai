@@ -11,7 +11,7 @@
 
 | 平台 | 目录 |
 | --- | --- |
-| Windows（本机） | `C:\Users\11ee11\.dsh\skills\game-de-ai\` |
+| Windows（DSH） | `%USERPROFILE%\.dsh\skills\game-de-ai\` |
 | macOS / Linux | `~/.dsh/skills/game-de-ai/` |
 
 生效方式：DSH 启动时扫描技能目录；新建会话即可看到 `game-de-ai` 出现在可用技能里。改完文件不需要「安装」，**新开会话（或重载技能目录）就生效**。
@@ -163,7 +163,7 @@ python "<技能目录>/scripts/copy_scan.py" --file <导出的文本.json> --jso
 
 - 输入是 `[{"id","type","text"}]`；`type` 用十类之一（button/nav/label/toast/tutorial/dialogue/narration/item/shop/ending/notice）。
 - **零命中 ≠ 通过**：它只查长度预算、占位符、连接词密度、客服腔这类机械项；「像不像人写的」靠 `COPY_REVIEW.md` 三层复核。
-- 本机 python：`C:\Users\11ee11\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe`（PATH 上的 python 是 2.7，别用）。
+- Python 环境：需 Python >= 3.9（Windows 下运行脚本建议设 `$env:PYTHONUTF8="1"`，确保中文路径与输出无编码抖动）。
 
 ## 五之三、出图怎么跑（本机现有 ComfyUI）
 

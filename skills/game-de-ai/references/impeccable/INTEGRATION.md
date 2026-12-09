@@ -1,6 +1,6 @@
 # Impeccable 集成方案（写入 game-de-ai 的确切方式）
 
-> 目标技能：`C:\Users\11ee11\.dsh\skills\game-de-ai\`（V0.1，已存在：SKILL.md + 8 个 references + 4 个 templates）。
+> 目标技能：`~/.dsh/skills/game-de-ai/`（V0.1，已存在：SKILL.md + 8 个 references + 4 个 templates）。
 > 本文只给方案与路径，**不代写主技能**（主技能由 Lead 落笔）。
 
 ## 1. 结论：vendored 进 references，不装成独立 skill
@@ -18,7 +18,7 @@
 ## 2. 落盘路径（Lead 照抄即可）
 
 ```
-C:\Users\11ee11\.dsh\skills\game-de-ai\
+~/.dsh/skills/game-de-ai/
 └── references\
     └── impeccable\
         ├── CORE_RULES.md      ← 本目录同名文件

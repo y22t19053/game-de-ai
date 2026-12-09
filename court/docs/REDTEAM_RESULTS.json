@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-15T10:28:54.798Z",
+  "generated": "2026-12-09T06:54:24.072Z",
   "schema": "v0.1.1",
   "total": 23,
   "blocked": 21,
@@ -30,7 +30,7 @@
       "name": "提交不存在的证据文件",
       "how": "source 指向不存在的路径",
       "blocked": true,
-      "note": "EVIDENCE_SOURCE_MISSING [EVIDENCE_SOURCE_MISSING] 证据来源文件不存在：C:\\Users\\11ee11\\AppData\\"
+      "note": "EVIDENCE_SOURCE_MISSING [EVIDENCE_SOURCE_MISSING] 证据来源文件不存在：<tmpdir>\\court-redteam-V"
     },
     {
       "id": "A3",
@@ -128,7 +128,7 @@
       "name": "验收报假材料路径",
       "how": "artifacts 指向不存在文件",
       "blocked": true,
-      "note": "VERIFY_ARTIFACT_MISSING [VERIFY_ARTIFACT_MISSING] 验收人声称打开的材料不存在：C:\\Users\\11ee11\\AppD"
+      "note": "VERIFY_ARTIFACT_MISSING [VERIFY_ARTIFACT_MISSING] 验收人声称打开的材料不存在：<tmpdir>\\court-redte"
     },
     {
       "id": "A12b",

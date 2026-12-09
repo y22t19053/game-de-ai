@@ -116,5 +116,5 @@ npx -y impeccable detect --list-rules
 | --- | --- |
 | `CORE_RULES.md` | `reference/craft.md`、`craft-floor.md`、`typeset.md`、`layout.md`、`colorize.md`、`animate.md`、`clarify.md`、`harden.md`、`bolder.md`、`quieter.md`、`distill.md`、`delight.md`、`critique.md`、`critique-rubric.md`、`crates/live/assets/antipatterns.json` |
 | `COMMANDS.md` | `SKILL.md`、`scripts/command-metadata.json`、45 个 playbook 的命令语义、`cli/bin/cli.js`、`README.md`、`/docs/detector` |
-| `INTEGRATION.md` | 上述全部 + 本机 `C:\Users\11ee11\.dsh\skills\game-de-ai\` 的实际文件盘点 |
+| `INTEGRATION.md` | 上述全部 + 本机 `~/.dsh/skills/game-de-ai/` 的实际文件盘点 |
 | `CORE_RULES.md` §8 | 62 条 ID 与阈值逐条取自 `antipatterns.json`，未做增删 |

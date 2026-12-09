@@ -61,8 +61,9 @@ function blocked(fn, codeHint) {
   try {
     fn();
   } catch (e) {
-    const hit = !codeHint || String(e.message).includes(codeHint);
-    return { blocked: true, note: `${e.code || 'ERR'} ${hit ? '' : `（期望 ${codeHint}）`}${String(e.message).slice(0, 60)}`.trim() };
+    const rawMsg = String(e.message).replaceAll(os.tmpdir(), '<tmpdir>');
+    const hit = !codeHint || rawMsg.includes(codeHint);
+    return { blocked: true, note: `${e.code || 'ERR'} ${hit ? '' : `（期望 ${codeHint}）`}${rawMsg.slice(0, 60)}`.trim() };
   }
   return { blocked: false, note: '未抛错' };
 }

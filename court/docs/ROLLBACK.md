@@ -37,7 +37,7 @@ node bin/court.mjs audit verify --root .
 ### 3. 灾难恢复（整个工程回滚）
 
 ```bash
-cd C:/Users/11ee11/Documents/deepseek-harness/default-workspace/game-de-ai-court
+cd <workspace>/game-de-ai-court
 git log --oneline                 # 找到 V0.1 或 V0.1.1 的 commit
 git checkout d0d83f8 -- .
 git clean -fd                     # 删除未跟踪的新文档（先确认没有要保留的案卷复制到别处）

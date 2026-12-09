@@ -20,10 +20,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node }}
-      - name: 测试（27 条制度规则）
+      - name: 测试（33 条制度与跨引擎工具门禁规则）
         run: npm test
-      - name: CLI 冒烟
+      - name: 红队回归（23 项攻击向量）
+        run: npm run test:redteam
+      - name: CLI 与静态体检冒烟
         run: |
           node court/bin/court.mjs case list --root court
           node court/bin/court.mjs metrics show --root court
           node court/bin/court.mjs log show --tail 3 --root court
+          python3 tools/pitfall_doctor.py . --json > /dev/null
