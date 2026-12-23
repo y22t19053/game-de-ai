@@ -44,6 +44,14 @@ python tools/pitfall_doctor.py .                      # Run cross-engine monolit
 | [`tools/`](tools/) | 跨引擎静态体检与音视频真值门禁（零三方 Python 依赖） | `pitfall_doctor.py`（拦巨石与假降级）、`audio_truth_qc.py`（拦电流底噪与电子假拟音）、`copy_scan.py`（G01–G17） |
 | [`docs/`](docs/) | 把它们接起来的四份规范 | 制度动机 / 多执行端并行 / 三类证据 / 合并·出包·投稿闸门 |
 
+
+### v1.0.0 新增：单步收口闸门、多视口真图连拍与零依赖 C++17 熔断守卫
+
+- `tools/ship_gate.py`：把静态红线检查、四闸开源自检与自动化测试命令压缩为单条命令，并追加防篡改 SHA-256 `SHIP_RECEIPTS.jsonl` 收据。
+- `tools/opensource_hygiene_gate.py`：四闸清理工具（`audit` / 保透明通道 `strip-png` / 8 MB `slice-zip`）。
+- `skills/game-de-ai/scripts/shot.mjs --matrix`：单次拉起无头浏览器连拍 `1440x900` / `390x844` / `844x390` 2× 真机视口，并硬断言 WebGL 静默假降级与安全区碰撞。
+- `hooks/agent_guard.cpp`：单文件 C++17 `PreToolUse`/`PostToolUse` 安全与 2-Strike/`stepIdx` 上下文熔断守卫（支持环境变量 `AGENT_READONLY_DIRS` 与 `AGENT_MAX_STEPS`）。
+
 ## 它解决什么问题
 
 AI 让做游戏变快了，也让「糊」变快了。速度上去了，判断力没跟上，于是这些句子变得很便宜：

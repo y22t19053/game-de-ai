@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T06:54:24.072Z",
+  "generated": "2026-12-23T06:31:14.907Z",
   "schema": "v0.1.1",
   "total": 23,
   "blocked": 21,
@@ -30,7 +30,7 @@
       "name": "提交不存在的证据文件",
       "how": "source 指向不存在的路径",
       "blocked": true,
-      "note": "EVIDENCE_SOURCE_MISSING [EVIDENCE_SOURCE_MISSING] 证据来源文件不存在：<tmpdir>\\court-redteam-V"
+      "note": "EVIDENCE_SOURCE_MISSING [EVIDENCE_SOURCE_MISSING] 证据来源文件不存在：<tmpdir>\\court-redteam-a"
     },
     {
       "id": "A3",

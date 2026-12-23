@@ -15,6 +15,14 @@ An acceptance apparatus for "AI-assisted game development". Four parts:
 | [`tools/`](tools/) | Cross-engine static doctor & audio/video truth gates (zero third-party Python deps) | `pitfall_doctor.py` (>650/1000L monoliths, silent WebGL→2D fallback, Godot autoload crash), `audio_truth_qc.py` (hum, pure-sine Oscillator fake foley, timer pulses), `copy_scan.py` (G01–G17) |
 | [`docs/`](docs/) | The specs that connect them | why a court / multi-agent parallelism / evidence tiers / shipping gates |
 
+
+### What's New in v1.0.0
+
+- `tools/ship_gate.py`: Single-command deterministic ship gate chaining `pitfall_doctor.py`, optional 4-gate hygiene checks, and `--test-cmd` into SHA-256 hash-chained `SHIP_RECEIPTS.jsonl`.
+- `tools/opensource_hygiene_gate.py`: Portable 4-gate repository auditor, RGBA-safe `strip-png`, and `8 MB` `slice-zip` packager.
+- `skills/game-de-ai/scripts/shot.mjs --matrix`: Single-browser CDP multi-viewport (`1440x900`, `390x844`, `844x390` @ 2×) capture with WebGL silent-fallback hard assertions.
+- `hooks/agent_guard.cpp`: Zero-dependency C++17 `PreToolUse`/`PostToolUse` safety, env-injection, and 2-Strike / `stepIdx` circuit-breaker hook (`AGENT_READONLY_DIRS`, `AGENT_MAX_STEPS`).
+
 ## The problem
 
 AI made building games faster. It also made *sloppiness* faster. These sentences became cheap:
